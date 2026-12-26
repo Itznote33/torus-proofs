@@ -11,4 +11,3 @@ def gate(chunk, scar, cut):
 scar = [1, 0, 1, 0, 1]
 print(gate([0, 0, 0, 0, 0], scar, 0.1))
 print(gate([1, 1, 1, 1, 1], scar, 0.1))
-    
